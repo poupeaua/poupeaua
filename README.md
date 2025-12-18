@@ -40,4 +40,7 @@ I'm best reached via [email](https://alexandrepoupeau.com/contact). I'm always o
   <a href="https://alexandrepoupeau.com/otary/">
   <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=poupeaua&repo=otary&bg_color=d76333%2Cd55c35%2Cecab30%2Cefcb32%2C99bf93%2C6eb8c8%2C1c538b&show_owner=true&title_color=fff&text_color=fff&icon_color=fff&hide_border=false&theme=default&border_radius=10" alt="GitHub repo-card Card" />
   </a>
+  <a href="https://anthropocenetimeline.com/">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=poupeaua&repo=anthropocene-timeline&show_owner=true&title_color=fff&text_color=fff&icon_color=fff&hide_border=false&theme=ambient_gradient&border_radius=10" alt="GitHub repo-card Card" />
+  </a>
 </p>
