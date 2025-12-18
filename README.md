@@ -1,16 +1,43 @@
-## Hi there 👋
+## Hi, I'm Alexandre 👋
 
-<!--
-**poupeaua/poupeaua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Senior ML Engineer. I grew up with a passion for mathematics and I ended up as a computer scientist specialized in machine learning.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on Data & AI as a freelancer. See my [Professional Portfolio](https://alexandrepoupeau.com/).
+- 🔨 I’m currently building an AI system for mexican architects in Yucatán.
+- ✨ I am passionate about mathematics, statistics, probability and machine learning. Learning new maths is always exciting! You can find me reading research mathematics & ML papers and doing some maths in my spare time.
+- 💖 Beside my work I love various forms of art, particularly card magic, music and painting. Check out my [Personal Website](https://alexandrepoupeau.com/personal/) to know more about me.
+- 🌱 I am particularly concerned about ecology. Check my educational website [Anthropocene Timeline](https://anthropocenetimeline.com/).
+- 🗣️ Fun fact: I made myself the challenge to master 5 languages before 30 years old.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm best reached via [email](https://alexandrepoupeau.com/contact). I'm always open to interesting conversations and collaboration.
+
+**<h3 align="left">Skills I’m constantly deepening</h3>**
+
+<div style="display: flex; flex-wrap: wrap; gap: 4px; justify-content: left;">
+  <img src="https://img.shields.io/badge/Python-306998?logo=python&logoColor=white" height="28" alt="Python" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" height="28" alt="FastAPI" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" height="28" alt="Flask" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white" height="28" alt="TensorFlow" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" height="28" alt="PyTorch" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikit-learn&logoColor=white" height="28" alt="Scikit-learn" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white" height="28" alt="Keras" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/NLTK-4B8BBE?logo=nltk&logoColor=white" height="28" alt="NLTK" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/XGBoost-FF9900?logo=xgboost&logoColor=white" height="28" alt="XGBoost" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/OpenCV-27338e?logo=OpenCV&logoColor=white" height="28" alt="OpenCV" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white" height="28" alt="Pandas" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white" height="28" alt="Plotly" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?logo=power%20bi&logoColor=black" height="28" alt="Power BI" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="28" alt="Docker" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?logo=amazon-aws&logoColor=white" height="28" alt="Amazon AWS" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?logo=google-cloud&logoColor=white" height="28" alt="Google Cloud" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?logo=azure-devops&logoColor=white" height="28" alt="Azure DevOps" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Terraform-623CE4?logo=terraform&logoColor=white" height="28" alt="Terraform" style="margin-right: 4px">
+</div>
+
+ **<h3 align="left">Highlights</h3>**
+
+<p align="left">
+  <a href="https://alexandrepoupeau.com/otary/">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=poupeaua&repo=otary&bg_color=d76333%2Cd55c35%2Cecab30%2Cefcb32%2C99bf93%2C6eb8c8%2C1c538b&show_owner=true&title_color=fff&text_color=fff&icon_color=fff&hide_border=false&theme=default&border_radius=10" alt="GitHub repo-card Card" />
+  </a>
+</p>
