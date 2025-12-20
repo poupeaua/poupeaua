@@ -15,8 +15,6 @@ I'm best reached via [email](https://alexandrepoupeau.com/contact). I'm always o
 
 <div style="display: flex; flex-wrap: wrap; gap: 4px; justify-content: left;">
   <img src="https://img.shields.io/badge/Python-306998?logo=python&logoColor=white" height="28" alt="Python" style="margin-right: 4px"> 
-  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" height="28" alt="FastAPI" style="margin-right: 4px"> 
-  <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" height="28" alt="Flask" style="margin-right: 4px"> 
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white" height="28" alt="TensorFlow" style="margin-right: 4px"> 
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" height="28" alt="PyTorch" style="margin-right: 4px"> 
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikit-learn&logoColor=white" height="28" alt="Scikit-learn" style="margin-right: 4px"> 
@@ -24,14 +22,25 @@ I'm best reached via [email](https://alexandrepoupeau.com/contact). I'm always o
   <img src="https://img.shields.io/badge/NLTK-4B8BBE?logo=nltk&logoColor=white" height="28" alt="NLTK" style="margin-right: 4px"> 
   <img src="https://img.shields.io/badge/XGBoost-FF9900?logo=xgboost&logoColor=white" height="28" alt="XGBoost" style="margin-right: 4px"> 
   <img src="https://img.shields.io/badge/OpenCV-27338e?logo=OpenCV&logoColor=white" height="28" alt="OpenCV" style="margin-right: 4px"> 
-  <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white" height="28" alt="Pandas" style="margin-right: 4px"> 
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white" height="28" alt="Plotly" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white" height="28" alt="Pandas" style="margin-right: 4px">
+  <img src="https://img.shields.io/badge/Spark-E25A1C?logo=apachespark&logoColor=white" height="28" alt="Spark" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white" height="28" alt="Airflow" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white" height="28" alt="Plotly" style="margin-right: 4px">
   <img src="https://img.shields.io/badge/Power_BI-F2C811?logo=power%20bi&logoColor=black" height="28" alt="Power BI" style="margin-right: 4px"> 
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="28" alt="Docker" style="margin-right: 4px"> 
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?logo=amazon-aws&logoColor=white" height="28" alt="Amazon AWS" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white" height="28" alt="AWS" style="margin-right: 4px"> 
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?logo=google-cloud&logoColor=white" height="28" alt="Google Cloud" style="margin-right: 4px"> 
-  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?logo=azure-devops&logoColor=white" height="28" alt="Azure DevOps" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Azure-0078D7?logo=azure&logoColor=white" height="28" alt="Azure" style="margin-right: 4px">
+  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" height="28" alt="FastAPI" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" height="28" alt="Flask" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="28" alt="Docker" style="margin-right: 4px">
+  <img src="https://img.shields.io/badge/Ansible-000000?logo=ansible&logoColor=white" height="28" alt="Ansible" style="margin-right: 4px">
+  <img src="https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white" height="28" alt="Nginx" style="margin-right: 4px"> 
   <img src="https://img.shields.io/badge/Terraform-623CE4?logo=terraform&logoColor=white" height="28" alt="Terraform" style="margin-right: 4px">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white" height="28" alt="PostgreSQL" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" height="28" alt="MySQL" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white" height="28" alt="Oracle" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white" height="28" alt="MariaDB" style="margin-right: 4px"> 
+  <img src="https://img.shields.io/badge/Cassandra-1287B1?logo=apache%20cassandra&logoColor=white" height="28" alt="Cassandra" style="margin-right: 4px">
 </div>
 
  **<h3 align="left">Highlights</h3>**
