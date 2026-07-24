@@ -51,6 +51,7 @@ I'm best reached via [email](https://alexandrepoupeau.com/contact). I'm always o
   <img src="https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white" height="28" alt="Oracle" style="margin-right: 4px"> 
   <img src="https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white" height="28" alt="MariaDB" style="margin-right: 4px"> 
   <img src="https://img.shields.io/badge/Cassandra-1287B1?logo=apache%20cassandra&logoColor=white" height="28" alt="Cassandra" style="margin-right: 4px">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" height="28" alt="MongoDB" style="margin-right: 4px">
   <img src="https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white" height="28" alt="Pydantic" style="margin-right: 4px">
   <img src="https://img.shields.io/badge/MkDocs-526CFE?logo=material%20for%20mkdocs&logoColor=white" height="28" alt="mkdocs" style="margin-right: 4px">
   <img src="https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white" height="28" alt="uv" style="margin-right: 4px">
